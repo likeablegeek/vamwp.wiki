@@ -123,3 +123,21 @@ Displays a list of aircraft based at the hub specified in the `hub_id` URL param
 *VAM Routes Map*
 
 Displays a map of routes to/from the hub specified in the `hub_id` URL parameter. This widget uses Google Maps.
+
+**Pilot Widgets**
+
+These widgets present information about a specific pilot and are designed to be used in an pilot details page -- either an unauthenticated page receiving the pilot to display in a URL parameter or an authenticated page and using the user's callsign to display the pilot's detail.
+
+These widgets must be used on a page which receives the VAM pilot ID in the `pilot_id` URL parameter or an a page where the user is logged into Wordpress and their callsign is their Wordpress user ID.
+
+*VAM Pilot Profile*
+
+Displays details of the pilot specified in the `pilot_id` URL parameter or for the logged in user if not specified. These details include name, callsign, hub, location and hours flown.
+
+*VAM Pilot Flights*
+
+Displays a list of flights flown by the pilot specified in the `pilot_id` URL parameter or for the logged in user if not specified.
+
+*VAM Pilot Flights Map*
+
+Displays a map of flights flown by the pilot specified in the `pilot_id` URL parameter or for the logged in user if not specified. The widget uses Google Maps.
