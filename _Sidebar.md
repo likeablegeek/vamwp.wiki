@@ -7,3 +7,5 @@
 [[Widgets]]
 
 [[Adding a Widget to a Sidebar]]
+
+[[Recommended Plugins]]
