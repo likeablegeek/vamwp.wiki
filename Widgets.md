@@ -94,3 +94,32 @@ Displays a list of frequencies for the airport specified in the `airport` URL pa
 
 Displays a list of near navigational aids for the airport specified in the `airport` URL parameter.
 
+**Hub Widgets**
+
+These widgets present information about a specific hub and are designed to be used in an hub details page providing the list of pilots, fleet and routes attached to a hub.
+
+These widgets must be used on a page which receives the VAM hub ID in the `hub_id` URL parameter.
+
+*VAM Airport Info*
+
+Displays a link to the airport information page for the hub specified in the `hub_id` URL parameter.
+
+*VAM Hub Details*
+
+Displays details of the hub specified in the `hub_id` URL parameter. These details include the airport name, the number of pilots and the number of aircraft based at the hub.
+
+*VAM Hub Routes*
+
+Displays a list of routes to/from the hub specified in the `hub_id` URL parameter.
+
+*VAM Hub Pilots*
+
+Displays a list of pilots based at the hub specified in the `hub_id` URL parameter.
+
+*VAM Hub Fleet*
+
+Displays a list of aircraft based at the hub specified in the `hub_id` URL parameter.
+
+*VAM Routes Map*
+
+Displays a map of routes to/from the hub specified in the `hub_id` URL parameter. This widget uses Google Maps.
