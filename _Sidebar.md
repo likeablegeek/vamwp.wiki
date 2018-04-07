@@ -5,3 +5,5 @@
 [[Settings]]
 
 [[Widgets]]
+
+[[Adding a Widget to a Sidebar]]
