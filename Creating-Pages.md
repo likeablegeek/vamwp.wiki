@@ -40,3 +40,17 @@ The first step is to create shortcodes for the widgets we want to include in mai
 
 * `VAM Aircraft Flights`
 * `VAM Aircraft Maintenance`
+
+To do this we simply drag these widgets into the `Widgets for Shortcodes` sidebar, give them titles and save them just as we did for the `VAM Fleet` widget in the previous example. You will want to copy the shortcodes for use in the page in the next step.
+
+Next we need to create a new Wordpress page and give it an appropriate title and then perform two steps:
+
+1. Past the shortcodes for the two widgets `VAM Aircraft Flights` and `VAM Aircraft Maintenance` into the body text of the page.
+2. In the page editor find the `Sidebar` box on the right side and click on `Enter New` and then enter a name for the page's custom sidebar such as `Airport Information Sidebar` and click the `Update` button in the `Sidebar` box.
+3. Publish the page. Make a note of the Permalink for the page -- we are interested in the root-relative path of the link for the page so if the URL is `http://www.mydomain.com/ops/airport-info`, the part we are interested in is `/ops/airport-info`.
+
+Now we return to Appearance > Widgets and we place the `VAM Aircraft Details` widget into the `Airport Information Sidebar`, give it a title and save it.
+
+The last step is to tell VAMwp that we have a Wordpress page to use to display aircraft details instead of the standard VAM page. To do this we go to the VAMwp settings page and find the URL in the *VAM URLs* section for `Operations > Fleet > Aircraft Details Page` and enter the root-relative path of the Permalink we noted about (`/ops/airport-info`) and save the change.
+
+Now if you reload the fleet page you created in the previous section and click the link for an aircraft you should see the aircraft details displayed in your Wordpress page we just created instead of the default VAM page we saw before. That is the link now should be to `/ops/airport-info?airport=OH-ATF`.
