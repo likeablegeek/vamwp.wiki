@@ -9,3 +9,5 @@
 [[Adding a Widget to a Sidebar]]
 
 [[Recommended Plugins]]
+
+[[Creating Pages]]
