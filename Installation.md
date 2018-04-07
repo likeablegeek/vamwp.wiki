@@ -14,4 +14,4 @@ The recommended structure is:
 1. Wordpress lives in the document root and is served up from your base URL such as `http://www.mydomain.com/`, and
 2. VAM lives in the `/vam/` subdirectory under the document root so that the VAM URL is `http://www.mydomain.com/vam/`.
 
-More detailed instructions on the various settings options, the available widgets, how to use widgets, how to build pages and more are in other sections of the Wiki.
+More detailed instructions on the [various settings options][[Settings]], the available widgets, how to use widgets, how to build pages and more are in other sections of the Wiki.
