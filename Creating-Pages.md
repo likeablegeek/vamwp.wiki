@@ -31,3 +31,7 @@ The key point with this page is that the links in the table for the aircraft reg
 In order to avoid linking out to these standard VAM pages, we want to create pages with VAMwp in Wordpress to replace those standard VAM pages. The following example creates just such a page for the aircraft details.
 
 **Creating the Aircraft Information Page**
+
+Now we want to create a page to display aircraft information details for a specific aircraft. This page will need to receive the aircraft ICAO through the `airport` URL parameter but as we will see later, VAMwp will handle this automatically for us.
+
+To do this we will be embedding widgets in the body of the page using the [amr shortcode any widget](https://wordpress.org/plugins/amr-shortcode-any-widget/) plugin and creating a custom sidebar for the page
