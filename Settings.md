@@ -6,4 +6,4 @@ This settings page provides three sections of settings which you can use:
 2. *VAM Database*: Tells VAMwp how to access your VAM database (as opposed to your Wordpress database).
 3. *VAM URLs*: Tells VAMwp when to use URLs in your Wordpress site to replace pages in VAM.
 
-=VAM Location=
+= VAM Location =
