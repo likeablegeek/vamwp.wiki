@@ -24,3 +24,9 @@ The *VAM Database* section has four settings you need to provide in order to all
 You need to set these four fields to make your widgets available for use. If these details are missing or incorrect and VAMwp cannot connect to your VAM database, then none of the widgets will be available in Wordpress.
 
 **VAM URLs**
+
+The *VAM URLs* section is entirely optional and is used to indicate when you want to replace links to pages in the VAM portal itself with internal links within your Wordpress web site.
+
+For instance, if you create a page to list your fleet in Wordpress using VAMwp, each aircraft displayed will link to the VAM aircraft details page for that aircraft (usually `/vam/index.php?page=plane_info_public`). If you then create a page with VAMwp in Wordpress to display aircraft details and the URL path for that page in Wordpress is `/operations/aircraft`, you would enter `/operations/aircraft` in the `Operations > Routes > Airport Information Page` field to cause VAMwp to change the links from the VAM aircraft details page to your new Wordpress aircraft information page.
+
+Concrete examples of this are elsewhere in the Wiki when the creation of pages with VAMwp is described.
