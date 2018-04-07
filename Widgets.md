@@ -68,3 +68,29 @@ Displays the maintenance history of the aircraft specified in the `registry_id` 
 
 Displays details of the aircraft specified in the `registry_id` URL parameter. These details include an image of the aircraft, its location and hub, hours flown, its booking and maintenance status and much more.
 
+**Airport Widgets**
+
+These widgets present information about a specific airport and are designed to be used in an airport information page providing weather, runway, frequency and other operational details of the airport.
+
+These widgets must be used on a page which receives the airport ICAO in the `airport` URL parameter.
+
+*VAM Airport Metar*
+
+Displays current weather/conditions information (METAR/TAR) for the airport specified in the `airport` URL parameter.
+
+*VAM Airport Map*
+
+Displays a map and satellite image of the airport specified in the `airport` URL parameter. This widget uses Google Maps.
+
+*VAM Airport Runways*
+
+Displays a list of runways for the airport specified in the `airport` URL parameter.
+
+*VAM Airport Frequencies*
+
+Displays a list of frequencies for the airport specified in the `airport` URL parameter.
+
+*VAM Airport Navaids*
+
+Displays a list of near navigational aids for the airport specified in the `airport` URL parameter.
+
