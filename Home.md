@@ -1,4 +1,4 @@
-#VAMwp Table of Contents#
+**VAMwp Wiki Table of Contents**
 
 1. [[Welcome to VAMwp]]
 2. [[Installation]]
