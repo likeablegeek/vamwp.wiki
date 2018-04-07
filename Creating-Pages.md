@@ -7,4 +7,21 @@ The two examples:
 
 **Creating the Fleet Page**
 
-To create the fleet page we will be creating a Wordpress page (not post). We will be embedding the `VAM Fleet` widget in the body of the page using 
+To create the fleet page we will be creating a Wordpress page (not post). We will be embedding the `VAM Fleet` widget in the body of the page using the [amr shortcode any widget](https://wordpress.org/plugins/amr-shortcode-any-widget/) plugin.
+
+First we need to create a shortcode for the widget. When you install the [amr shortcode any widget](https://wordpress.org/plugins/amr-shortcode-any-widget/) plugin, a new sidebar is created called the `Widgets for Shortcodes` sidebar. This sidebar is not displayed anywhere but is just used to generate the shortcodes for widgets not used in other sidebars.
+
+To create the shortcode for the `VAM Fleet` widget, there are three steps to follow on the Appearance > Widgets admin page:
+
+1. Drag the `VAM Fleet` widget into the `Widgets for Shortcodes` sidebar.
+2. Enter a title that you want to display for the widget on your site.
+3. Click on `Save`.
+
+After you save the widget, a shortcode will be displayed under the widget title that will look like this: `[do_widget id=vam_widget_fleet-2]`. The exact `id` may be different. Copy this shortcode as you will need it in the next part of the process.
+
+Next we need to create the page to display the fleet:
+
+1. Create a new page in Wordpress and give it whatever title you want.
+2. Paste the shortcode into the body text of the page and publish the page.
+
+The result is when you view the page it will display a list of your airline's fleet much like the example on the VAMwp reference site (https://www.finnairvirtual.fi/home/operations/fleet/).
