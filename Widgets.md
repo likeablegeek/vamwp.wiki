@@ -49,3 +49,22 @@ Displays a complete list of airline ranks.
 *VAM Awards*
 
 Displays a complete list of airline awards.
+
+**Aircraft Widgets**
+
+These widgets present information about a specific aircraft and are designed to be used in an aircraft details/information page.
+
+These widgets must be used on a page which receives the aircraft registry id in the `registry_id` URL parameter.
+
+*VAM Aircraft Flights*
+
+Displays a list of all flights by the aircraft specified in the `registry_id` URL parameter.
+
+*VAM Aircraft Maintenance*
+
+Displays the maintenance history of the aircraft specified in the `registry_id` URL parameter.
+
+*VAM Aircraft Details*
+
+Displays details of the aircraft specified in the `registry_id` URL parameter. These details include an image of the aircraft, its location and hub, hours flown, its booking and maintenance status and much more.
+
