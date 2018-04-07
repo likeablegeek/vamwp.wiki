@@ -1,10 +1,11 @@
 VAMwp provides a single settings page in the Wordpress admin interface which is found at Settings > VAMwp.
 
-This settings page provides three sections of settings which you can use:
+This settings page provides four sections of settings which you can use:
 
 1. *VAM Location*: Tells VAMwp where your VAM installation is relative to your Wordpress installation.
 2. *VAM Database*: Tells VAMwp how to access your VAM database (as opposed to your Wordpress database).
 3. *VAM URLs*: Tells VAMwp when to use URLs in your Wordpress site to replace pages in VAM.
+4. *Google Maps*: Tells VAMwp your Google Maps API key.
 
 **VAM Location**
 
@@ -32,3 +33,9 @@ For instance, if you create a page to list your fleet in Wordpress using VAMwp, 
 Concrete examples of this are elsewhere in the Wiki when the creation of pages with VAMwp is described.
 
 The key is, you can start using VAMwp without entering any values in this section of the settings page.
+
+**Google Maps**
+
+The *Google Maps* contains a single setting: `Google Maps API Key`. This should indicate the the Google Maps API Key issued specifically for your site.
+
+You should set this value before attempting to use any of VAMwp's maps widgets.
