@@ -5,6 +5,8 @@ The two examples:
 1. Creating a page to display the airline's fleet of aircraft. This is comparable to the `/vam/index.php?page=fleet_public` page in a typical VAM site.
 2. Creating a page to display details of a specific aircraft. This is comparable to the `/vam/index.php?page=plane_info_public` page in a typical VAM site.
 
+The same principles work for creating any general information page or pilot/aircraft/airport/hub-specific information page.
+
 **Creating the Fleet Page**
 
 To create the fleet page we will be creating a Wordpress page (not post). We will be embedding the `VAM Fleet` widget in the body of the page using the [amr shortcode any widget](https://wordpress.org/plugins/amr-shortcode-any-widget/) plugin.
