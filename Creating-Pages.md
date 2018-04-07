@@ -25,3 +25,9 @@ Next we need to create the page to display the fleet:
 2. Paste the shortcode into the body text of the page and publish the page.
 
 The result is when you view the page it will display a list of your airline's fleet much like the example on the VAMwp reference site (https://www.finnairvirtual.fi/home/operations/fleet/).
+
+The key point with this page is that the links in the table for the aircraft registry, hub and location all link out to the appropriate standard pages in your VAM installation. In this example, for instance, the link for the aircraft `OH-ATF` would be to https://www.finnairvirtual.fi/vam/index.php?page=plane_info_public&registry_id=OH-ATF.
+
+In order to avoid linking out to these standard VAM pages, we want to create pages with VAMwp in Wordpress to replace those standard VAM pages. The following example creates just such a page for the aircraft details.
+
+**Creating the Aircraft Information Page**
