@@ -1,4 +1,4 @@
-[[Home]]
+[[Welcome to VAMwp]]
 
 [[Installation]]
 
