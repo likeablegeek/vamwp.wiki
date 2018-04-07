@@ -34,4 +34,9 @@ In order to avoid linking out to these standard VAM pages, we want to create pag
 
 Now we want to create a page to display aircraft information details for a specific aircraft. This page will need to receive the aircraft ICAO through the `airport` URL parameter but as we will see later, VAMwp will handle this automatically for us.
 
-To do this we will be embedding widgets in the body of the page using the [amr shortcode any widget](https://wordpress.org/plugins/amr-shortcode-any-widget/) plugin and creating a custom sidebar for the page
+To do this we will be embedding widgets in the body of the page using the [amr shortcode any widget](https://wordpress.org/plugins/amr-shortcode-any-widget/) plugin and creating a custom sidebar for the page using the [Simple Page Sidebars](https://wordpress.org/plugins/simple-page-sidebars/) plugin.
+
+The first step is to create shortcodes for the widgets we want to include in main body of the page. We will include these widgets in the main body:
+
+* `VAM Aircraft Flights`
+* `VAM Aircraft Maintenance`
